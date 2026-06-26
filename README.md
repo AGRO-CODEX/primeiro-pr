@@ -1,6 +1,6 @@
 # Primeiro PR
 
-Este repositório foi criado para demonstar o fluxo de Pull Request com GitHub CLI.
+Este repositório foi criado para demonstrar o fluxo de Pull Request com GitHub CLI.
 
 ## Como contribuir
 
